@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PT Amanah | Landing Page</title>
+
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <style>
+        html{
+            scroll-behavior:smooth;
+        }
+
+        body{
+            font-family:Arial, Helvetica, sans-serif;
+            background:linear-gradient(135deg,#4c0519,#7e22ce,#db2777);
+            color:#fff;
+        }
+
+        .glass{
+            background:rgba(255,255,255,.08);
+            backdrop-filter:blur(12px);
+            border:1px solid rgba(255,255,255,.15);
+        }
+
+        .section-title{
+            position:relative;
+            display:inline-block;
+        }
+
+        .section-title::after{
+            content:"";
+            position:absolute;
+            left:0;
+            bottom:-8px;
+            width:60%;
+            height:4px;
+            border-radius:999px;
+            background:#f9a8d4;
+        }
+
+        .card:hover{
+            transform:translateY(-8px);
+            transition:.3s;
+        }
+    </style>
+</head>
+
+<body>
+
+<!-- Navbar -->
+<header class="fixed top-0 left-0 w-full z-50 glass">
+    <div class="max-w-6xl mx-auto px-6 py-4 flex justify-between items-center">
+        <h1 class="text-2xl font-bold text-pink-300">
+            PT Amanah
+        </h1>
+
+        <nav class="hidden md:flex gap-8">
+            <a href="#hero" class="hover:text-pink-300">Beranda</a>
+            <a href="#about" class="hover:text-pink-300">Tentang</a>
+            <a href="#services" class="hover:text-pink-300">Layanan</a>
+            <a href="#contact" class="hover:text-pink-300">Kontak</a>
+        </nav>
+    </div>
+</header>
+
+<!-- Hero -->
+<section id="hero" class="min-h-screen flex items-center">
+    <div class="max-w-6xl mx-auto px-6 grid md:grid-cols-2 gap-10 items-center">
+
+        <div>
+            <p class="text-pink-300 text-lg mb-3">
+                Selamat Datang 👋
+            </p>
+
+            <h2 class="text-5xl md:text-6xl font-extrabold leading-tight mb-6">
+                PT <span class="text-pink-300">Amanah</span>
+            </h2>
+
+            <p class="text-lg text-gray-200 leading-relaxed mb-8">
+                Kami adalah perusahaan yang berkomitmen memberikan solusi
+                profesional, terpercaya, dan berkualitas untuk mendukung
+                perkembangan bisnis serta kebutuhan pelanggan dengan pelayanan
+                terbaik.
+            </p>
+
+            <a href="#contact"
+               class="bg-pink-500 hover:bg-pink-600 px-8 py-4 rounded-full font-semibold transition">
+                Hubungi Kami
+            </a>
+        </div>
+
+        <div class="flex justify-center">
+            <img
+            src="https://images.unsplash.com/photo-1520607162513-77705c0f0d4f?w=700"
+            alt="Office"
+            class="rounded-3xl shadow-2xl w-full max-w-md">
+        </div>
+
+    </div>
+</section>
+
+<!-- Tentang -->
+<section id="about" class="py-20">
+    <div class="max-w-6xl mx-auto px-6">
+
+        <h2 class="section-title text-4xl font-bold mb-12">
+            Tentang Kami
+        </h2>
+
+        <div class="glass rounded-3xl p-8 leading-8 text-gray-100">
+            <p>
+                PT Amanah merupakan perusahaan yang mengutamakan profesionalisme,
+                integritas, dan inovasi dalam memberikan layanan kepada setiap
+                pelanggan. Kami percaya bahwa kepercayaan dibangun melalui kualitas,
+                tanggung jawab, dan komitmen untuk memberikan hasil terbaik.
+            </p>
+
+            <br>
+
+            <p>
+                Dengan semangat kolaborasi dan pelayanan yang ramah, kami siap menjadi
+                mitra terpercaya dalam mendukung berbagai kebutuhan bisnis maupun
+                individu secara berkelanjutan.
+            </p>
+        </div>
+
+    </div>
+</section>
+
+<!-- Layanan -->
+<section id="services" class="py-20">
+
+    <div class="max-w-6xl mx-auto px-6">
+
+        <h2 class="section-title text-4xl font-bold mb-14">
+            Keahlian & Layanan
+        </h2>
+
+        <div class="grid md:grid-cols-3 gap-8">
+
+            <div class="glass card rounded-3xl p-8 text-center">
+                <div class="text-5xl mb-4">💼</div>
+                <h3 class="text-2xl font-bold mb-3">
+                    Konsultasi
+                </h3>
+                <p class="text-gray-200">
+                    Memberikan solusi dan pendampingan profesional sesuai kebutuhan
+                    bisnis pelanggan.
+                </p>
+            </div>
+
+            <div class="glass card rounded-3xl p-8 text-center">
+                <div class="text-5xl mb-4">🚀</div>
+                <h3 class="text-2xl font-bold mb-3">
+                    Pengembangan
+                </h3>
+                <p class="text-gray-200">
+                    Menghadirkan inovasi dan strategi yang efektif untuk meningkatkan
+                    kualitas layanan maupun bisnis.
+                </p>
+            </div>
+
+            <div class="glass card rounded-3xl p-8 text-center">
+                <div class="text-5xl mb-4">🤝</div>
+                <h3 class="text-2xl font-bold mb-3">
+                    Kemitraan
+                </h3>
+                <p class="text-gray-200">
+                    Membangun kerja sama jangka panjang yang saling menguntungkan
+                    dengan berbagai pihak.
+                </p>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- Kontak -->
+<section id="contact" class="py-20">
+
+    <div class="max-w-5xl mx-auto px-6">
+
+        <div class="glass rounded-3xl p-10">
+
+            <h2 class="section-title text-4xl font-bold mb-10">
+                Kontak Kami
+            </h2>
+
+            <div class="grid md:grid-cols-2 gap-8">
+
+                <div>
+                    <h3 class="text-2xl font-semibold mb-4">
+                        PT Amanah
+                    </h3>
+
+                    <p class="mb-3">
+                        📍 Indonesia
+                    </p>
+
+                    <p class="mb-3">
+                        📞 +62 812-3456-7890
+                    </p>
+
+                    <p class="mb-3">
+                        ✉️ info@ptamanah.com
+                    </p>
+
+                    <p>
+                        🌐 www.ptamanah.com
+                    </p>
+                </div>
+
+                <form class="space-y-4">
+
+                    <input
+                        type="text"
+                        placeholder="Nama"
+                        class="w-full p-3 rounded-xl text-black">
+
+                    <input
+                        type="email"
+                        placeholder="Email"
+                        class="w-full p-3 rounded-xl text-black">
+
+                    <textarea
+                        rows="5"
+                        placeholder="Pesan"
+                        class="w-full p-3 rounded-xl text-black"></textarea>
+
+                    <button
+                        class="w-full bg-pink-500 hover:bg-pink-600 py-3 rounded-xl font-semibold transition">
+                        Kirim Pesan
+                    </button>
+
+                </form>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- Footer -->
+<footer class="py-8 text-center border-t border-white/20">
+    <p class="text-gray-200">
+        © 2026 PT Amanah. Seluruh Hak Cipta Dilindungi.
+    </p>
+</footer>
+
+</body>
+</html>
